@@ -29,5 +29,9 @@ console.log(divide(10,5));
     return a+b;
 })(2,3);
 
+// g1
+//g2
+
+
 
  
